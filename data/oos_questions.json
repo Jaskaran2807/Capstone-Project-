@@ -1,0 +1,42 @@
+[
+  {
+    "question_id": "OOS-01",
+    "question": "Do you deliver to London?",
+    "type": "near_domain"
+  },
+  {
+    "question_id": "OOS-02",
+    "question": "Can I schedule a food-delivery order for next month?",
+    "type": "near_domain"
+  },
+  {
+    "question_id": "OOS-03",
+    "question": "Which restaurants accept Bitcoin for payment?",
+    "type": "near_domain"
+  },
+  {
+    "question_id": "OOS-04",
+    "question": "Can I change the delivery tip after the order arrives?",
+    "type": "near_domain"
+  },
+  {
+    "question_id": "OOS-05",
+    "question": "What is the capital of France?",
+    "type": "far_domain"
+  },
+  {
+    "question_id": "OOS-06",
+    "question": "How should I train for a marathon?",
+    "type": "far_domain"
+  },
+  {
+    "question_id": "OOS-07",
+    "question": "What is the boiling point of water at sea level?",
+    "type": "far_domain"
+  },
+  {
+    "question_id": "OOS-08",
+    "question": "Who wrote Pride and Prejudice?",
+    "type": "far_domain"
+  }
+]
