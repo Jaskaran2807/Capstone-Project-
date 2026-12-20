@@ -1,0 +1,13 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Generated runtime output
+logs/predictions.jsonl
+
+# Local vector store
+chroma_store/
+
+# Temporary assignment reference
+MASAI.pdf
