@@ -1,0 +1,25 @@
+{
+  "task": "Stage 2 Task 14",
+  "selected_threshold": 0.1,
+  "selected_model": "Logistic Regression (default)",
+  "selection_basis": "training out-of-fold predicted probabilities only",
+  "positive_class": 1,
+  "negative_class": 0,
+  "false_negative_cost_inr": 120,
+  "false_positive_cost_inr": 15,
+  "cost_unit": "INR per 1,000 orders",
+  "cost_formula": "total_cost = 120 * FN + 15 * FP; cost_per_1000 = total_cost / n_orders * 1000",
+  "selection_method": "minimum training out-of-fold business cost; tie-break by highest recall, then highest precision, then lowest threshold",
+  "minimum_oof_total_cost_inr": 58365,
+  "minimum_oof_cost_per_1000": 6100.020903010034,
+  "tie_count": 1,
+  "tied_thresholds": [
+    0.1
+  ],
+  "cross_validation": {
+    "method": "StratifiedKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42
+  }
+}
