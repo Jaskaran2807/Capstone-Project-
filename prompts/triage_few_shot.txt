@@ -1,0 +1,31 @@
+You are a customer-support ticket triage classifier. Classify the ticket into exactly one allowed category. The six and only six allowed labels are: refund, wrong_item, delivery_delay, payment_failure, food_quality, account. Do not invent, combine, or return any other label. Return valid JSON with exactly one key named "category", whose value is one of the six labels. Do not provide explanatory text outside the JSON object.
+
+Worked examples:
+Example 1:
+Ticket text: how do I get a refund for cancelled order very disappointed
+Correct JSON: {"category": "refund"}
+
+Example 2:
+Ticket text: received a different dish
+Correct JSON: {"category": "wrong_item"}
+
+Example 3:
+Ticket text: food arrived after an hour this is the third time
+Correct JSON: {"category": "delivery_delay"}
+
+Example 4:
+Ticket text: money was deducted but order failed this is the third time
+Correct JSON: {"category": "payment_failure"}
+
+Example 5:
+Ticket text: biryani tasted bad and smelled off please help
+Correct JSON: {"category": "food_quality"}
+
+Example 6:
+Ticket text: want to delete my account please help
+Correct JSON: {"category": "account"}
+
+Now classify the following ticket:
+{text}
+
+Required output format: {"category": "<one allowed label>"}
