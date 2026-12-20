@@ -1,0 +1,213 @@
+{
+  "comparisons": {
+    "shifted_test": [
+      {
+        "actual_non_missing": 2392,
+        "bins_used": 6,
+        "feature": "items",
+        "ks_p_value": 0.8565964479164787,
+        "ks_statistic": 0.013795986622073597,
+        "model_feature": true,
+        "psi": 0.0016637045400518923,
+        "reference_non_missing": 9568,
+        "status": "no drift",
+        "type": "numeric"
+      },
+      {
+        "actual_non_missing": 2392,
+        "bins_used": 10,
+        "feature": "order_value_inr",
+        "ks_p_value": 0.11717977727894495,
+        "ks_statistic": 0.02717391304347827,
+        "model_feature": true,
+        "psi": 0.003610301401104611,
+        "reference_non_missing": 9568,
+        "status": "no drift",
+        "type": "numeric"
+      },
+      {
+        "actual_non_missing": 2275,
+        "bins_used": 10,
+        "feature": "distance_km",
+        "ks_p_value": 3.266e-321,
+        "ks_statistic": 0.6271985064685478,
+        "model_feature": true,
+        "psi": 4.923228722703508,
+        "reference_non_missing": 9206,
+        "status": "significant drift",
+        "type": "numeric"
+      },
+      {
+        "actual_non_missing": 2323,
+        "bins_used": 10,
+        "feature": "prep_time_min",
+        "ks_p_value": 0.8598588717419355,
+        "ks_statistic": 0.013891575734005901,
+        "model_feature": false,
+        "psi": 0.0049364966899153855,
+        "reference_non_missing": 9277,
+        "status": "no drift",
+        "type": "numeric"
+      },
+      {
+        "actual_non_missing": 2316,
+        "bins_used": 5,
+        "feature": "rider_load",
+        "ks_p_value": 0.9261639018033524,
+        "ks_statistic": 0.012590645673421608,
+        "model_feature": false,
+        "psi": 0.0030296461830245694,
+        "reference_non_missing": 9285,
+        "status": "no drift",
+        "type": "numeric"
+      },
+      {
+        "actual_non_missing": 2392,
+        "bins_used": 1,
+        "feature": "promo_used",
+        "ks_p_value": 0.8175592877082389,
+        "ks_statistic": 0.014423076923076983,
+        "model_feature": true,
+        "psi": 0.0,
+        "reference_non_missing": 9568,
+        "status": "no drift",
+        "type": "numeric"
+      },
+      {
+        "actual_counts": {
+          "__missing__": 31,
+          "clear": 1323,
+          "heavy_rain": 598,
+          "rain": 440
+        },
+        "bins_used": 4,
+        "categories": [
+          "clear",
+          "rain",
+          "heavy_rain",
+          "__missing__"
+        ],
+        "feature": "weather",
+        "model_feature": true,
+        "psi": 0.2417762012047194,
+        "reference_counts": {
+          "__missing__": 198,
+          "clear": 6635,
+          "heavy_rain": 738,
+          "rain": 1997
+        },
+        "status": "significant drift",
+        "type": "categorical"
+      }
+    ],
+    "test": [
+      {
+        "actual_non_missing": 2392,
+        "bins_used": 6,
+        "feature": "items",
+        "ks_p_value": 0.8565964479164787,
+        "ks_statistic": 0.013795986622073597,
+        "model_feature": true,
+        "psi": 0.0016637045400518923,
+        "reference_non_missing": 9568,
+        "status": "no drift",
+        "type": "numeric"
+      },
+      {
+        "actual_non_missing": 2392,
+        "bins_used": 10,
+        "feature": "order_value_inr",
+        "ks_p_value": 0.11717977727894495,
+        "ks_statistic": 0.02717391304347827,
+        "model_feature": true,
+        "psi": 0.003610301401104611,
+        "reference_non_missing": 9568,
+        "status": "no drift",
+        "type": "numeric"
+      },
+      {
+        "actual_non_missing": 2275,
+        "bins_used": 10,
+        "feature": "distance_km",
+        "ks_p_value": 0.35814771028482234,
+        "ks_statistic": 0.02156787379468239,
+        "model_feature": true,
+        "psi": 0.006631409118714256,
+        "reference_non_missing": 9206,
+        "status": "no drift",
+        "type": "numeric"
+      },
+      {
+        "actual_non_missing": 2323,
+        "bins_used": 10,
+        "feature": "prep_time_min",
+        "ks_p_value": 0.8598588717419355,
+        "ks_statistic": 0.013891575734005901,
+        "model_feature": false,
+        "psi": 0.0049364966899153855,
+        "reference_non_missing": 9277,
+        "status": "no drift",
+        "type": "numeric"
+      },
+      {
+        "actual_non_missing": 2316,
+        "bins_used": 5,
+        "feature": "rider_load",
+        "ks_p_value": 0.9261639018033524,
+        "ks_statistic": 0.012590645673421608,
+        "model_feature": false,
+        "psi": 0.0030296461830245694,
+        "reference_non_missing": 9285,
+        "status": "no drift",
+        "type": "numeric"
+      },
+      {
+        "actual_non_missing": 2392,
+        "bins_used": 1,
+        "feature": "promo_used",
+        "ks_p_value": 0.8175592877082389,
+        "ks_statistic": 0.014423076923076983,
+        "model_feature": true,
+        "psi": 0.0,
+        "reference_non_missing": 9568,
+        "status": "no drift",
+        "type": "numeric"
+      },
+      {
+        "actual_counts": {
+          "__missing__": 41,
+          "clear": 1601,
+          "heavy_rain": 202,
+          "rain": 548
+        },
+        "bins_used": 4,
+        "categories": [
+          "clear",
+          "rain",
+          "heavy_rain",
+          "__missing__"
+        ],
+        "feature": "weather",
+        "model_feature": true,
+        "psi": 0.004086789800509409,
+        "reference_counts": {
+          "__missing__": 198,
+          "clear": 6635,
+          "heavy_rain": 738,
+          "rain": 1997
+        },
+        "status": "no drift",
+        "type": "categorical"
+      }
+    ]
+  },
+  "reference": "data/train.csv",
+  "shift": {
+    "final_heavy_rain_rows": 598,
+    "original_heavy_rain_rows": 202,
+    "relabelled_rows": 396,
+    "rows": 2392,
+    "seed": 42,
+    "target_heavy_rain_rows": 598
+  }
+}
