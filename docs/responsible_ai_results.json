@@ -1,0 +1,471 @@
+{
+  "fairness": {
+    "by_city": [
+      {
+        "city": "Bengaluru",
+        "false_positive_rate": 0.1710843373493976,
+        "fn": 15,
+        "fp": 71,
+        "n": 445,
+        "positives": 30,
+        "precision": 0.1744186046511628,
+        "selection_rate": 0.19325842696629214,
+        "tn": 344,
+        "tp": 15,
+        "true_positive_rate": 0.5
+      },
+      {
+        "city": "Delhi",
+        "false_positive_rate": 0.1373873873873874,
+        "fn": 11,
+        "fp": 61,
+        "n": 466,
+        "positives": 22,
+        "precision": 0.1527777777777778,
+        "selection_rate": 0.15450643776824036,
+        "tn": 383,
+        "tp": 11,
+        "true_positive_rate": 0.5
+      },
+      {
+        "city": "Hyderabad",
+        "false_positive_rate": 0.14386792452830188,
+        "fn": 11,
+        "fp": 61,
+        "n": 449,
+        "positives": 25,
+        "precision": 0.18666666666666668,
+        "selection_rate": 0.16703786191536749,
+        "tn": 363,
+        "tp": 14,
+        "true_positive_rate": 0.56
+      },
+      {
+        "city": "Mumbai",
+        "false_positive_rate": 0.16367265469061876,
+        "fn": 23,
+        "fp": 82,
+        "n": 549,
+        "positives": 48,
+        "precision": 0.2336448598130841,
+        "selection_rate": 0.19489981785063754,
+        "tn": 419,
+        "tp": 25,
+        "true_positive_rate": 0.5208333333333334
+      },
+      {
+        "city": "Pune",
+        "false_positive_rate": 0.16851441241685144,
+        "fn": 19,
+        "fp": 76,
+        "n": 483,
+        "positives": 32,
+        "precision": 0.14606741573033707,
+        "selection_rate": 0.18426501035196688,
+        "tn": 375,
+        "tp": 13,
+        "true_positive_rate": 0.40625
+      }
+    ],
+    "demographic_parity_difference": 0.04039338008239718,
+    "equal_opportunity_difference": 0.15375000000000005,
+    "selection_ratio": 0.7927479844370463,
+    "selection_ratio_flagged": true,
+    "small_positive_count_warning": true,
+    "threshold": 0.1
+  },
+  "metrics": {
+    "cancel_risk": {
+      "by_city": {
+        "Bengaluru": {
+          "f1": 0.25862068965517243,
+          "n": 445,
+          "precision": 0.1744186046511628,
+          "recall": 0.5
+        },
+        "Delhi": {
+          "f1": 0.23404255319148937,
+          "n": 466,
+          "precision": 0.1527777777777778,
+          "recall": 0.5
+        },
+        "Hyderabad": {
+          "f1": 0.28,
+          "n": 449,
+          "precision": 0.18666666666666668,
+          "recall": 0.56
+        },
+        "Mumbai": {
+          "f1": 0.3225806451612903,
+          "n": 549,
+          "precision": 0.2336448598130841,
+          "recall": 0.5208333333333334
+        },
+        "Pune": {
+          "f1": 0.21487603305785125,
+          "n": 483,
+          "precision": 0.14606741573033707,
+          "recall": 0.40625
+        }
+      },
+      "f1": 0.26621160409556316,
+      "pr_auc": 0.20943301686232926,
+      "precision": 0.18181818181818182,
+      "recall": 0.4968152866242038,
+      "threshold": 0.1
+    },
+    "eta": {
+      "by_city": {
+        "Bengaluru": {
+          "mae": 4.7122623973182804,
+          "n": 445,
+          "rmse": 5.999527981361756
+        },
+        "Delhi": {
+          "mae": 4.55673498256571,
+          "n": 466,
+          "rmse": 6.2182217568501
+        },
+        "Hyderabad": {
+          "mae": 4.533279776365672,
+          "n": 449,
+          "rmse": 5.855565172572669
+        },
+        "Mumbai": {
+          "mae": 4.563495962570692,
+          "n": 549,
+          "rmse": 5.797055607818329
+        },
+        "Pune": {
+          "mae": 4.693535610309177,
+          "n": 483,
+          "rmse": 5.984320166519338
+        }
+      },
+      "mae": 4.6104409997914235,
+      "rmse": 5.967371247633738
+    }
+  },
+  "oversight": {
+    "bands": [
+      {
+        "action": "no action",
+        "band": "no action",
+        "fn_cost_inr_per_1000": 3963.2107023411368,
+        "fp_cost_inr_per_1000": 0.0,
+        "observed_cancel_rate": 0.040244523688232295,
+        "orders_per_1000": 820.6521739130435,
+        "threshold_rule": "<0.10"
+      },
+      {
+        "action": "proactive confirmation message",
+        "band": "proactive confirmation message",
+        "fn_cost_inr_per_1000": 0.0,
+        "fp_cost_inr_per_1000": 2201.0869565217395,
+        "observed_cancel_rate": 0.176056338028169,
+        "orders_per_1000": 178.09364548494983,
+        "threshold_rule": "0.10\u2013<0.50"
+      },
+      {
+        "action": "human support call",
+        "band": "human support call",
+        "fn_cost_inr_per_1000": 0.0,
+        "fp_cost_inr_per_1000": 0.0,
+        "observed_cancel_rate": 1.0,
+        "orders_per_1000": 1.254180602006689,
+        "threshold_rule": ">=0.50"
+      }
+    ],
+    "cost_basis": "Existing sweep costs: INR 120 per FN and INR 15 per FP; staffing cost was not provided."
+  },
+  "privacy_inventory": [
+    {
+      "classification": "direct identifier",
+      "decision": "do not log",
+      "file": "orders.csv",
+      "key_or_column": "order_id",
+      "reason": "Stable entity or record identifier can link records."
+    },
+    {
+      "classification": "direct identifier",
+      "decision": "do not log",
+      "file": "orders.csv",
+      "key_or_column": "customer_id",
+      "reason": "Stable entity or record identifier can link records."
+    },
+    {
+      "classification": "direct identifier",
+      "decision": "do not log",
+      "file": "orders.csv",
+      "key_or_column": "restaurant_id",
+      "reason": "Stable entity or record identifier can link records."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "orders.csv",
+      "key_or_column": "order_ts",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "orders.csv",
+      "key_or_column": "city",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "orders.csv",
+      "key_or_column": "items",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "orders.csv",
+      "key_or_column": "order_value_inr",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "orders.csv",
+      "key_or_column": "distance_km",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "orders.csv",
+      "key_or_column": "prep_time_min",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "orders.csv",
+      "key_or_column": "rider_load",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "orders.csv",
+      "key_or_column": "weather",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "orders.csv",
+      "key_or_column": "payment_mode",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "non-identifying",
+      "decision": "do not log",
+      "file": "orders.csv",
+      "key_or_column": "promo_used",
+      "reason": "Outcome, flag, or content field is unnecessary in prediction logs."
+    },
+    {
+      "classification": "non-identifying",
+      "decision": "do not log",
+      "file": "orders.csv",
+      "key_or_column": "delivery_time_min",
+      "reason": "Outcome, flag, or content field is unnecessary in prediction logs."
+    },
+    {
+      "classification": "non-identifying",
+      "decision": "do not log",
+      "file": "orders.csv",
+      "key_or_column": "cancelled",
+      "reason": "Outcome, flag, or content field is unnecessary in prediction logs."
+    },
+    {
+      "classification": "non-identifying",
+      "decision": "do not log",
+      "file": "orders.csv",
+      "key_or_column": "refund_issued",
+      "reason": "Outcome, flag, or content field is unnecessary in prediction logs."
+    },
+    {
+      "classification": "direct identifier",
+      "decision": "do not log",
+      "file": "customers.csv",
+      "key_or_column": "customer_id",
+      "reason": "Stable entity or record identifier can link records."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "customers.csv",
+      "key_or_column": "city",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "customers.csv",
+      "key_or_column": "monthly_orders",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "customers.csv",
+      "key_or_column": "avg_order_value_inr",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "customers.csv",
+      "key_or_column": "promo_share",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "customers.csv",
+      "key_or_column": "late_night_share",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "direct identifier",
+      "decision": "do not log",
+      "file": "restaurants.csv",
+      "key_or_column": "restaurant_id",
+      "reason": "Stable entity or record identifier can link records."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "restaurants.csv",
+      "key_or_column": "cuisine",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "restaurants.csv",
+      "key_or_column": "rating",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "non-identifying",
+      "decision": "do not log",
+      "file": "restaurants.csv",
+      "key_or_column": "avg_prep_min",
+      "reason": "Outcome, flag, or content field is unnecessary in prediction logs."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "restaurants.csv",
+      "key_or_column": "price_tier",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "direct identifier",
+      "decision": "do not log",
+      "file": "interactions.csv",
+      "key_or_column": "user_id",
+      "reason": "Stable entity or record identifier can link records."
+    },
+    {
+      "classification": "direct identifier",
+      "decision": "do not log",
+      "file": "interactions.csv",
+      "key_or_column": "restaurant_id",
+      "reason": "Stable entity or record identifier can link records."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "interactions.csv",
+      "key_or_column": "rating",
+      "reason": "Attribute or combination can narrow or re-identify a row."
+    },
+    {
+      "classification": "direct identifier",
+      "decision": "do not log",
+      "file": "tickets.csv",
+      "key_or_column": "ticket_id",
+      "reason": "Stable entity or record identifier can link records."
+    },
+    {
+      "classification": "non-identifying",
+      "decision": "do not log",
+      "file": "tickets.csv",
+      "key_or_column": "text",
+      "reason": "Outcome, flag, or content field is unnecessary in prediction logs."
+    },
+    {
+      "classification": "non-identifying",
+      "decision": "do not log",
+      "file": "tickets.csv",
+      "key_or_column": "category",
+      "reason": "Outcome, flag, or content field is unnecessary in prediction logs."
+    },
+    {
+      "classification": "direct identifier",
+      "decision": "do not log",
+      "file": "anomaly_truth.csv",
+      "key_or_column": "order_id",
+      "reason": "Stable entity or record identifier can link records."
+    },
+    {
+      "classification": "direct identifier",
+      "decision": "do not log",
+      "file": "help_center.json",
+      "key_or_column": "doc_id",
+      "reason": "Stable document or question identifier."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "help_center.json",
+      "key_or_column": "text",
+      "reason": "Free text may contain identifying details."
+    },
+    {
+      "classification": "non-identifying",
+      "decision": "do not log",
+      "file": "golden_set.json",
+      "key_or_column": "expected_doc_id",
+      "reason": "Metadata or label without identity."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "golden_set.json",
+      "key_or_column": "question",
+      "reason": "Free text may contain identifying details."
+    },
+    {
+      "classification": "quasi-identifier",
+      "decision": "do not log",
+      "file": "oos_questions.json",
+      "key_or_column": "question",
+      "reason": "Free text may contain identifying details."
+    },
+    {
+      "classification": "direct identifier",
+      "decision": "do not log",
+      "file": "oos_questions.json",
+      "key_or_column": "question_id",
+      "reason": "Stable document or question identifier."
+    },
+    {
+      "classification": "non-identifying",
+      "decision": "do not log",
+      "file": "oos_questions.json",
+      "key_or_column": "type",
+      "reason": "Metadata or label without identity."
+    }
+  ],
+  "threshold": 0.1
+}
